@@ -1,0 +1,36 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Model files (terlalu besar untuk GitHub)
+*.h5
+*.keras
+
+# Dataset (terlalu besar untuk GitHub)
+dataset_download/
+dataset_final/
+dataset_spectrogram/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Output training
+*.png
